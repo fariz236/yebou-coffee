@@ -1,0 +1,912 @@
+[
+  {
+    "id": "cat23",
+    "name": [
+      "V60",
+      "في 60"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Costa Rica Black Honey Geisha",
+          "جيشا العسل الأسود من كوستاريكا"
+        ],
+        "description": [
+          "Process: Black Honey \nNotes: Sugarcane, Tamarind, Pear, Apricot",
+          "سكر القصب، تمر هندي، كمثرى، مشمش"
+        ],
+        "price": 30,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Ethiopia Chelchele H30",
+          "إثيوبيا تشيلتشيلي إتش 30"
+        ],
+        "description": [
+          "Process: Natural Anaerobic\nNotes : Stone Fruit, Mandarin, Orange, Hibiscus.",
+          "مشرق وزهري، بنفحات حمضية رقيقة ونهاية حلوة ونظيفة."
+        ],
+        "price": 25,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Mango Ferment No. 1",
+          "مانجو فيرمنت رقم 1"
+        ],
+        "description": [
+          "Process: Washed Anearobic \nNotes: Mango, Vanilla, Coconut",
+          "معالجة لاهوائية مغسولة. إيحاءات المانجو والفانيليا وجوز الهند."
+        ],
+        "price": 29,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Yellow Fruit",
+          "كولومبيا يلو فروت"
+        ],
+        "description": [
+          "Process : Natural Anearobic\nNotes : Honey Lemonade, Gooseberries, Passion Fruit",
+          "معالجة طبيعية لاهوائية. إيحاءات الليمون بالعسل وعنب الثعلب والباشن فروت."
+        ],
+        "price": 29,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Candy Crush",
+          "كولومبيا كاندي كراش"
+        ],
+        "description": [
+          "Process: Co-Fermented\nNotes: Candy, Black Currant, Carammel",
+          "حلو وحيوي، بنفحات فاكهية تشبه الحلوى، وقوام غني ونهاية ناعمة تدوم طويلاً."
+        ],
+        "price": 27,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Indonesia Bali Mt. Shangyang",
+          "إندونيسيا بالي جبل شانغيانغ"
+        ],
+        "description": [
+          "Process - Thermal Shock\nNotes - Mango, Banana, Sugarcane",
+          "العملية صدمة حرارية\nالمذاق مانجو موز قصب السكر"
+        ],
+        "price": 25,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Grape",
+          "كولومبيا غريب"
+        ],
+        "description": [
+          "Process : Co-Fermented\nNotes : Grapes, Blueberries, Red Grapes",
+          "تخمير مشترك. إيحاءات العنب والتوت الأزرق والعنب الأحمر."
+        ],
+        "price": 27,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Red Berries",
+          "كولومبيا ريد بيريز"
+        ],
+        "description": [
+          "Process : Natural Anaerobic \nNotes : Strawberry, Passion Fruit, Raspberry",
+          "معالجة طبيعية لاهوائية. إيحاءات الفراولة والباشن فروت وتوت العليق."
+        ],
+        "price": 29,
+        "image": "/photos/v60.jpg",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat14",
+    "name": [
+      "Espresso Bar",
+      "ركن الإسبريسو"
+    ],
+    "milk": [
+      "Almond Milk (3QR) • Oatly (3QR) • Coconut Milk (3QR) • Lactose Free Milk • Skimmed Milk • Low Fat Milk",
+      "حليب اللوز (3 ر.ق) • أوتلي (3 ر.ق) • حليب جوز الهند (3 ر.ق) • حليب خالي من اللاكتوز • حليب منزوع الدسم • حليب قليل الدسم"
+    ],
+    "items": [
+      {
+        "name": [
+          "Iced Americano",
+          "أمريكانو مثلج"
+        ],
+        "description": [
+          "Bold espresso with chilled water.",
+          "إسبريسو غني مع ماء بارد."
+        ],
+        "price": 15,
+        "image": "/photos/americano.jpg",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Espresso",
+          "إسبريسو"
+        ],
+        "description": [
+          "A bold, full-bodied shot of expertly brewed coffee with a rich aroma and smooth finish.",
+          "جرعة إسبريسو غنية وقوية، تُحضَّر بإتقان لتمنحك نكهة عميقة ورائحة آسرة ونهاية ناعمة."
+        ],
+        "price": 12,
+        "image": "/photos/espresso.jpg",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Americano",
+          "أمريكانو"
+        ],
+        "description": [
+          "Espresso balanced with hot water for a clean, smooth cup.",
+          "إسبريسو ممزوج بالماء الساخن لمذاق خفيف ومتوازن."
+        ],
+        "price": 15,
+        "image": "/menu/15.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Iced Flat White",
+          "فلات وايت مثلج"
+        ],
+        "description": [
+          "Bold espresso with smooth chilled milk.",
+          "إسبريسو غني مع حليب بارد وناعم."
+        ],
+        "price": 20,
+        "image": "/menu/16.webp",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Cortado",
+          "كورتادو"
+        ],
+        "description": [
+          "Espresso softened with warm milk for a balanced taste.",
+          "إسبريسو مع حليب دافئ لمذاق متوازن وناعم."
+        ],
+        "price": 20,
+        "image": "/menu/17.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Flat White",
+          "فلات وايت"
+        ],
+        "description": [
+          "Smooth espresso with velvety steamed milk.",
+          "إسبريسو ناعم مع حليب مبخر بقوام كريمي."
+        ],
+        "price": 20,
+        "image": "/menu/18.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Mocha",
+          "موكا"
+        ],
+        "description": [
+          "Espresso, chocolate and steamed milk in a smooth blend.",
+          "إسبريسو مع الشوكولاتة والحليب المبخر بمذاق غني وناعم."
+        ],
+        "price": 23,
+        "image": "/menu/19.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Latte",
+          "لاتيه"
+        ],
+        "description": [
+          "Smooth espresso with creamy steamed milk.",
+          "إسبريسو ناعم مع حليب مبخر كريمي."
+        ],
+        "price": 21,
+        "image": "/menu/20.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Cappuccino",
+          "كابتشينو"
+        ],
+        "description": [
+          "Bold espresso with steamed milk and a light foam.",
+          "إسبريسو غني مع حليب مبخر ورغوة خفيفة."
+        ],
+        "price": 21,
+        "image": "/menu/21.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Ye Latte",
+          "يلاتيه"
+        ],
+        "description": [
+          "Our signature latte with a smooth, creamy finish.",
+          "لاتيه خاص بنا بقوام كريمي ونهاية ناعمة."
+        ],
+        "price": 25,
+        "image": "/menu/20.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Spanish Latte",
+          "سبانش لاتيه"
+        ],
+        "description": [
+          "Espresso with creamy milk and a touch of sweetness.",
+          "إسبريسو مع حليب كريمي ولمسة من الحلاوة."
+        ],
+        "price": 23,
+        "image": "/menu/20.webp",
+        "temp": "hot"
+      },
+      {
+        "name": [
+          "Iced Latte",
+          "لاتيه مثلج"
+        ],
+        "description": [
+          "Smooth espresso with chilled milk.",
+          "إسبريسو ناعم مع حليب بارد."
+        ],
+        "price": 21,
+        "image": "/menu/24.webp",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Iced Yelatte",
+          "يلاتيه مثلج"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 25,
+        "image": "/menu/25.webp",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Iced Spanish Latte",
+          "سبانش لاتيه مثلج"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 23,
+        "image": "/menu/26.webp",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Iced Tamr Latte",
+          "تمر لاتيه"
+        ],
+        "description": [
+          "Espresso and creamy milk with the natural sweetness of dates.",
+          "إسبريسو وحليب كريمي مع حلاوة التمر الطبيعية"
+        ],
+        "price": 30,
+        "image": "/menu/27.webp",
+        "temp": "cold"
+      },
+      {
+        "name": [
+          "Iced Biscoff Latte",
+          "لاتيه بيسكوف مثلج"
+        ],
+        "description": [
+          "Creamy iced latte with a rich Biscoff twist.",
+          "لاتيه مثلج كريمي بنكهة بيسكوف الغنية"
+        ],
+        "price": 25,
+        "image": "/menu/28.webp",
+        "temp": "cold"
+      }
+    ]
+  },
+  {
+    "id": "cat16",
+    "name": [
+      "Matcha",
+      "ماتشا"
+    ],
+    "milk": [
+      "Almond Milk (3QR) • Oatly (3QR) • Coconut Milk (3QR) • Lactose Free Milk • Skimmed Milk • Low Fat Milk",
+      "حليب اللوز (3 ر.ق) • أوتلي (3 ر.ق) • حليب جوز الهند (3 ر.ق) • حليب خالي من اللاكتوز • حليب منزوع الدسم • حليب قليل الدسم"
+    ],
+    "items": [
+      {
+        "name": [
+          "Matcha Latte",
+          "ماتشا لاتيه"
+        ],
+        "description": [
+          "Smooth matcha blended with creamy milk for a rich, balanced taste.",
+          "ماتشا ناعمة ممزوجة بالحليب الكريمي لمذاق غني ومتوازن."
+        ],
+        "price": 20,
+        "image": "/menu/29.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Iced Matcha",
+          "ماتشا مثلجة"
+        ],
+        "description": [
+          "Chilled matcha, smooth and refreshing.",
+          "ماتشا باردة، ناعمة ومنعشة."
+        ],
+        "price": 20,
+        "image": "/photos/iced-matcha.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "YeMatcha Latte",
+          "يماتشا لاتيه"
+        ],
+        "description": [
+          "Our signature matcha latte with a smooth, creamy finish.",
+          "ماتشا لاتيه الخاصة بنا بقوام كريمي ونهاية ناعمة."
+        ],
+        "price": 25,
+        "image": "/photos/ye-matcha.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Tamr Matcha",
+          "تمر ماتشا"
+        ],
+        "description": [
+          "Smooth matcha and creamy milk with the natural sweetness of dates.",
+          "ماتشا ناعمة مع حليب كريمي وحلاوة التمر الطبيعية."
+        ],
+        "price": 30,
+        "image": "/photos/tamr-matcha.jpg",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat22",
+    "name": [
+      "Iced Tea",
+      "شاي مثلج"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Classic Karkade",
+          "كركديه كلاسيك"
+        ],
+        "description": [
+          "Refreshing classic hibiscus iced tea with a naturally tangy, floral taste.",
+          "شاي كركديه منعش بنكهة طبيعية منعشة ولمسة زهرية مميزة."
+        ],
+        "price": 28,
+        "image": "/photos/karkade.jpg",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Passion Breeze",
+          "باشن بريز"
+        ],
+        "description": [
+          "A refreshing tropical iced tea with bright passion fruit notes.",
+          "شاي مثلج استوائي منعش بنكهة الباشن فروت المميزة."
+        ],
+        "price": 18,
+        "image": "/photos/passion-breeze.jpg",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat18",
+    "name": [
+      "Desserts",
+      "حلويات"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Brookie",
+          "بروكي"
+        ],
+        "description": [
+          "Brownie + Cookie",
+          "براوني وكوكيز"
+        ],
+        "price": 28,
+        "image": "/menu/35.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Banana Pudding",
+          "بودينغ الموز"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 25,
+        "image": "/menu/36.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Heavenly Choco",
+          "هيفنلي شوكو"
+        ],
+        "description": [
+          "A decadent chocolate dessert with a smooth, rich finish.",
+          "حلى شوكولاتة فاخر بقوام ناعم ومذاق غني."
+        ],
+        "price": 20,
+        "image": "/menu/37.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Chocolate Chip Cookie",
+          "كوكي برقائق الشوكولاتة"
+        ],
+        "description": [
+          "Soft-baked cookie loaded with rich chocolate chips.",
+          "كوكي طري محشو برقائق الشوكولاتة الغنية."
+        ],
+        "price": 10,
+        "image": "/menu/38.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Kinder Cookie",
+          "كوكي كيندر"
+        ],
+        "description": [
+          "Soft-baked cookie filled with creamy Kinder chocolate.",
+          "كوكي طري محشو بشوكولاتة كيندر الكريمية"
+        ],
+        "price": 13,
+        "image": "/menu/39.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Rocky Road",
+          "روكي رود"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 11,
+        "image": "/menu/40.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Saffron Bites",
+          "لقيمات بالزعفران"
+        ],
+        "description": [
+          "Golden bite-sized treats infused with aromatic saffron.",
+          "لقيمات ذهبية بنكهة الزعفران العطرية."
+        ],
+        "price": 15,
+        "image": "/menu/41.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Halu Gahwa",
+          "حلو قهوة"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 18,
+        "image": "/menu/42.webp",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat19",
+    "name": [
+      "All Day",
+      "طوال اليوم"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Overnight Oats",
+          "أوفرنايت أوتس"
+        ],
+        "description": [
+          "Creamy overnight oats, perfectly chilled for a wholesome start.",
+          "شوفان كريمي محضر طوال الليل ويقدم بارداً لبداية متوازنة."
+        ],
+        "price": 29,
+        "image": "/menu/43.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Melt My Halloumi",
+          "ميلت ماي حلومي"
+        ],
+        "description": [
+          "Warm, golden halloumi with a deliciously rich and savoury finish.",
+          "جبنة حلومي دافئة وذهبية بنكهة غنية ولذيذة."
+        ],
+        "price": 25,
+        "image": "/menu/44.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Granola Parfait",
+          "جرانولا بارفيه"
+        ],
+        "description": [
+          "Creamy layers topped with crunchy granola for a light, satisfying treat.",
+          "طبقات كريمية مع جرانولا مقرمشة لمذاق خفيف ولذيذ.."
+        ],
+        "price": 30,
+        "image": "/menu/45.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Cheese Croissant",
+          "كرواسون بالجبن"
+        ],
+        "description": [
+          "Flaky, buttery croissant filled with rich, creamy cheese.",
+          "كرواسون هش بالزبدة محشو بالجبن الكريمي الغني."
+        ],
+        "price": 18,
+        "image": "/menu/46.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Almond Croissant",
+          "كرواسون باللوز"
+        ],
+        "description": [
+          "Buttery, flaky croissant filled with a rich almond cream.",
+          "كرواسون هش بالزبدة محشو بكريمة اللوز الغنية."
+        ],
+        "price": 20,
+        "image": "/menu/47.webp",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat20",
+    "name": [
+      "Water",
+      "مياه"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Still Water",
+          "مياه عادية"
+        ],
+        "description": [
+          "Pure, refreshing water served chilled.",
+          "مياه نقية ومنعشة تقدم باردة."
+        ],
+        "price": 8,
+        "image": "/menu/48.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Sparkling Water",
+          "مياه غازية"
+        ],
+        "description": [
+          "Crisp sparkling water for a light, refreshing finish.",
+          "مياه غازية منعشة بنكهة خفيفة ونقية."
+        ],
+        "price": 10,
+        "image": "/menu/49.webp",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat26",
+    "name": [
+      "Coffee Retail",
+      "قهوة التجزئة"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Ethiopia Chelchele H30 – 250g",
+          "إثيوبيا تشيلشيلي H30 – 250 جم"
+        ],
+        "description": [
+          "Process - Natural Anaerobic\nNotes - Stone Fruit, Mandarin Orange, Hibiscus, Pineapple",
+          "طريقة المعالجة - لاهوائية طبيعية الإيحاءات - فواكه حجرية، برتقال يوسفي، كركديه، أناناس"
+        ],
+        "price": 130,
+        "image": "/menu/50.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Costa Rica Geisha – 250g",
+          "كوستاريكا جيشا – 250 جم"
+        ],
+        "description": [
+          "Costa rica, vista al chirripo variety, geisha process: black honey \nnotes: tamarind, sugarcane, apricot and pear",
+          "كوستاريكا، فيستا آل تشيريبو، الصنف جيشا، المعالجة بلاك هني العسل الأسود، الإيحاءات تمر هندي، قصب السكر، مشمش وكمثرى."
+        ],
+        "price": 160,
+        "image": "/menu/51.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Brazil Carmo De Minas – 1kg",
+          "برازيلي كارمو دي ميناس – 1 كجم"
+        ],
+        "description": [
+          "Process - Natural\nNotes - Caramel, Mocha, Hazelnut",
+          "المعالجة: طبيعي \nالنكهات: كراميل، موكا، بندق"
+        ],
+        "price": 170,
+        "image": "/menu/52.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Candy Crush – 250g",
+          "كاندي كرش – 250 جم"
+        ],
+        "description": [
+          "Process - Thermal Shock\nNotes - Mango, Banana, Sugarcane",
+          "العملية صدمة حرارية\nالمذاق مانجو موز قصب السكر"
+        ],
+        "price": 140,
+        "image": "/menu/53.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Yellow Fruit - 250g",
+          "كولومبيا يلو فروت – 250 جرام"
+        ],
+        "description": [
+          "Process - Natural Aneoarbic\nNotes - Honey Lemonade, Gooseberry, Passionfruit",
+          "المعالجة: طبيعي ولاهوائي\nالنكهات: ليمونادة بالعسل، عنب الثعلب، باشن فروت"
+        ],
+        "price": 140,
+        "image": "/menu/54.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Indonesia Bali Mt. Shangyang – 250g",
+          "إندونيسيا بالي جبل شانغيانغ – 250 جم"
+        ],
+        "description": [
+          "Rich and smooth coffee with earthy and sweet notes.",
+          "قهوة غنية وناعمة بنفحات ترابية وحلوة."
+        ],
+        "price": 140,
+        "image": "/menu/55.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Mango Ferment No.1 - 250g",
+          "مانجو فيرمنت رقم 1 - 250 جرام"
+        ],
+        "description": [
+          "Colombia\nProcess - Washed Anearobic\nNotes - Vanilla, Mango, Coconut",
+          "كولومبيا\nالمعالجة - مغسولة لاهوائية\nالنكهات - فانيليا، مانجو، جوز الهند"
+        ],
+        "price": 165,
+        "image": "/menu/56.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Colombia Red Berries - 250g",
+          "كولومبيا ريد بيري – 250 جرام"
+        ],
+        "description": [
+          "Process -  Anearobic 72 Hours\nNotes - Strawberry, Passionfruit, Raspberry",
+          "المعالجة: تخمير لاهوائي لمدة 72 ساعة\nالنكهات: فراولة، باشن فروت، توت العليق"
+        ],
+        "price": 140,
+        "image": "/menu/57.webp",
+        "temp": ""
+      }
+    ]
+  },
+  {
+    "id": "cat21",
+    "name": [
+      "1 liter",
+      "1 لتر"
+    ],
+    "milk": [
+      "",
+      ""
+    ],
+    "items": [
+      {
+        "name": [
+          "Chocolate Chip Cookies (5 pcs)",
+          "كوكيز برقائق الشوكولاتة (5 قطع)"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 45,
+        "image": "/menu/58.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Kinder Cookies (5 pc)",
+          "كوكيز كيندر (5 قطع)"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 60,
+        "image": "/menu/59.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Iced Spanish Bottle",
+          "قهوة إسبانية مثلجة"
+        ],
+        "description": [
+          "Smooth Spanish latte, served chilled in a 1L bottle.",
+          "لاتيه إسباني ناعم ومنعش، يُقدم بارداً في عبوة سعة 1 لتر."
+        ],
+        "price": 130,
+        "image": "/menu/60.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Iced Latte Bottle",
+          "لاتيه مثلج"
+        ],
+        "description": [
+          "Smooth and refreshing iced latte, served in a 1L bottle.",
+          "لاتيه مثلج ناعم ومنعش، يُقدم في عبوة سعة 1 لتر."
+        ],
+        "price": 120,
+        "image": "/menu/60.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Karkade Bottle",
+          "زجاجة كركديه كلاسيك"
+        ],
+        "description": [
+          "Refreshing classic hibiscus drink with a naturally tangy, floral taste.",
+          "مشروب كركديه كلاسيكي منعش بنكهة طبيعية منعشة ولمسة زهرية مميزة."
+        ],
+        "price": 130,
+        "image": "/menu/62.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Passion Iced Tea",
+          "شاي مثلج بالباشن"
+        ],
+        "description": [
+          "Refreshing iced tea with a sweet, tropical passion fruit flavour.",
+          "شاي مثلج منعش بنكهة الباشن فروت الحلوة والاستوائية"
+        ],
+        "price": 130,
+        "image": "/menu/63.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Iced Latte Box – 6 Bottles",
+          "بوكس لاتيه مثلج – 6 عبوات"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 220,
+        "image": "/menu/64.webp",
+        "temp": ""
+      },
+      {
+        "name": [
+          "Iced Spanish Latte Box – 6 Bottles",
+          "صندوق لاتيه إسباني مثلج – 6 زجاجات"
+        ],
+        "description": [
+          "",
+          ""
+        ],
+        "price": 230,
+        "image": "/menu/64.webp",
+        "temp": ""
+      }
+    ]
+  }
+]
